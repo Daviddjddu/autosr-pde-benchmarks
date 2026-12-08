@@ -1,4 +1,4 @@
-# Recovering Explicit Solutions to High-Dimensional PDEs with AutoSR
+# Symbolic Solution Recovery on High-Dimensional PDE Benchmarks with AutoSR
 
 Research code and archived results for the manuscript by Jianda Du, Youran Sun, and Haizhao Yang. AutoSR proposes explicit formulas for solutions of partial differential equations (PDEs). This repository pairs the formulas with the problems that produced them and the calculations used to check them.
 
