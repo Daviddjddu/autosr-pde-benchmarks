@@ -1,0 +1,6 @@
+{
+  "finite_difference_observed_order": 1.9866018578270004,
+  "boundary_sample_count": 3000,
+  "interior_sample_count": 5000,
+  "finite_difference_sample_count": 1000
+}

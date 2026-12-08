@@ -1,0 +1,5 @@
+candidate,lambda,A,beta,objective_RMS
+iteration 1: constant psi=1,-2.8960995795554174,nan,nan,0.9655102065463745
+iteration 2a: exp; relative residual fit,-3.0,0.9057269309969423,0.2,2.549938432841897e-16
+iteration 2b: exp; direct field-residual fit,-3.0,0.9057269309969423,0.2,3.536526989696898e-16
+iteration 3: cancellation coefficients,-3.0,0.9057269309969422,0.2,3.0278613286034574e-16

@@ -1,0 +1,2 @@
+dimension,exact_gamma,normalization_quadrature,normalization_error,max_abs_PDE_residual_over_0_to_6,u_at_origin,normalization_constant_from_radial_integral
+10,10,1,2.220446049250313e-16,0,0.05716435640373629,0.05716435640373629

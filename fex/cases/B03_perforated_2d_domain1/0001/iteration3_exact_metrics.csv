@@ -1,0 +1,5 @@
+metric,value
+analytic_pde_max_abs,0.0
+boundary_max_abs,0.0
+interior_sample_count,13610
+boundary_sample_count,3060

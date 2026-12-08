@@ -1,0 +1,15 @@
+{
+  "candidate": "a0 + a1*S1 + a2*S2 + a3*S3",
+  "coefficients_a0_a1_a2_a3": [
+    -2.2199143991389924e-13,
+    6.840540609281315e-15,
+    -1.2623947491611166e-15,
+    1.0000000000000007
+  ],
+  "design_rank": 4,
+  "design_condition_number": 239082.38589685678,
+  "test_pde_residual_max_abs": 2.842170943040401e-14,
+  "test_pde_residual_rms": 1.314008868426119e-14,
+  "boundary_residual_max_abs": 7.815970093361102e-14,
+  "boundary_residual_rms": 3.5171900026965155e-14
+}

@@ -1,0 +1,6 @@
+Reference cutoff: 40; residual=6.014e-16
+lambda_strong=-0.2658780338622578
+lambda_weak=-0.004994543800531442
+lambda_total=-0.3108289280670408
+cutoff5_lambda=-0.3108289280670408; cutoff5_residual=1.520e-08
+Mathieu check minus cutoff-40 values: strong=-5.551e-17, weak=-1.735e-18

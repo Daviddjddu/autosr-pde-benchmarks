@@ -1,0 +1,35 @@
+{
+  "dimension": 10,
+  "exact_lambda": 98.69604401089359,
+  "rayleigh_fit": {
+    "a": 1.1331391043079615,
+    "objective": 98.69749621316451
+  },
+  "residual_fit": {
+    "a": 1.0725536875294943,
+    "objective_sq": 0.5049165472479393
+  },
+  "modes": [
+    {
+      "n": 1,
+      "lambda": 98.69604401089359,
+      "interior_nodes_per_axis": 0
+    },
+    {
+      "n": 2,
+      "lambda": 394.78417604357435,
+      "interior_nodes_per_axis": 1
+    },
+    {
+      "n": 3,
+      "lambda": 888.2643960980422,
+      "interior_nodes_per_axis": 2
+    },
+    {
+      "n": 4,
+      "lambda": 1579.1367041742974,
+      "interior_nodes_per_axis": 3
+    }
+  ],
+  "quadrature_order": 400
+}

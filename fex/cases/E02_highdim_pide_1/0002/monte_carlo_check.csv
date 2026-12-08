@@ -1,0 +1,2 @@
+samples,estimate_E_normZ2_over_d,analytic_E_normZ2_over_d,absolute_error,standard_error,z_score
+50000,1.0000954051493636,1.0001,4.594850636419068e-06,8.925389469926455e-06,0.5148067377789094

@@ -1,0 +1,5 @@
+quantity,value
+E[exp(Z)],1.539180296935723
+"C_1, analytical jump eigenvalue",0.0
+"C_2, quadratic jump eigenvalue",0.13305229994601064
+max abs quadrature residual for u=x,0.0

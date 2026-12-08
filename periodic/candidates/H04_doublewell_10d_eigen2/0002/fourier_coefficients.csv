@@ -1,0 +1,13 @@
+mode,term,coefficient
+strong_first_odd,sin(1x),1.4090904602353924
+strong_first_odd,sin(3x),-0.12021172149490889
+strong_first_odd,sin(5x),0.0036350747407596163
+strong_first_odd,sin(7x),-5.585888866919897e-05
+strong_first_odd,sin(9x),5.18432311336853e-07
+strong_first_odd,sin(11x),-3.2184598666135603e-09
+weak_ground_even,cos(0x),0.99937692178284
+weak_ground_even,cos(2x),-0.04991431809084673
+weak_ground_even,cos(4x),0.00031187254797534396
+weak_ground_even,cos(6x),-8.661962187608123e-07
+weak_ground_even,cos(8x),1.3533280929029507e-09
+weak_ground_even,cos(10x),-1.3532614434000554e-12

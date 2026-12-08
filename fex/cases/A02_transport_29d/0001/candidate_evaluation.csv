@@ -1,0 +1,4 @@
+candidate,omega,max_initial_condition_error,max_abs_fd_pde_residual,rms_fd_pde_residual,analytic_residual_amplitude,symbolic_residual
+correct_transport,1.0,0.0,1.1382716991192865e-09,3.247294538571161e-10,0.0,0
+stationary_initial_extension,0.0,0.0,22.77525334037737,15.341285238485554,22.776546738526,-22.7765467385*cos(phase)
+wrong_transport_sign,-1.0,0.0,45.55119150805485,32.389027153448815,45.553093477052,-45.5530934771*cos(phase)

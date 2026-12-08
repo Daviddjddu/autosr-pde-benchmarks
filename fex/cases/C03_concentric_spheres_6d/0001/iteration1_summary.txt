@@ -1,0 +1,6 @@
+Iteration 1: drift-free harmonic ansatz
+q(A)=1
+q(R)=0
+q range=[0, 1]
+max |Lq|=80.313725490196077
+Conclusion: boundary values and range pass, but the drift term makes the PDE residual large.

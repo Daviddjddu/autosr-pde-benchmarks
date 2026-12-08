@@ -1,0 +1,90 @@
+{
+  "seed": 240218,
+  "n_train": 12000,
+  "n_test": 30000,
+  "exact_A": 0.3333333333333333,
+  "exact_beta": 1.0,
+  "fits": [
+    {
+      "formulation": "reduced_linear",
+      "start_id": 0,
+      "A": 0.14186581412735125,
+      "beta": 1.4508407801794398,
+      "test_rmse_R_over_u": 0.0002778873551235831,
+      "test_max_abs_R_over_u": 0.0027333982960722203,
+      "nfev": 27
+    },
+    {
+      "formulation": "reduced_linear",
+      "start_id": 1,
+      "A": 0.3333333333333594,
+      "beta": 0.9999999999999533,
+      "test_rmse_R_over_u": 8.317210712656751e-15,
+      "test_max_abs_R_over_u": 9.936496070395151e-15,
+      "nfev": 9
+    },
+    {
+      "formulation": "reduced_linear",
+      "start_id": 2,
+      "A": 0.3333333333340501,
+      "beta": 0.9999999999987992,
+      "test_rmse_R_over_u": 3.797025943901964e-13,
+      "test_max_abs_R_over_u": 3.873568132917171e-13,
+      "nfev": 11
+    },
+    {
+      "formulation": "absolute_linear",
+      "start_id": 0,
+      "A": 2.8577997660547093e-07,
+      "beta": 0.35245927175764513,
+      "test_rmse_R_over_u": 1.134593451164098,
+      "test_max_abs_R_over_u": 1.34082813123998,
+      "nfev": 14
+    },
+    {
+      "formulation": "absolute_linear",
+      "start_id": 1,
+      "A": 2.1555551261218913e-08,
+      "beta": 3.5572709548595247,
+      "test_rmse_R_over_u": 1.4212973561837408,
+      "test_max_abs_R_over_u": 1.628150685192335,
+      "nfev": 20
+    },
+    {
+      "formulation": "absolute_linear",
+      "start_id": 2,
+      "A": 0.33333333333333337,
+      "beta": 0.9999999999999999,
+      "test_rmse_R_over_u": 7.998872461737123e-17,
+      "test_max_abs_R_over_u": 2.220446049250313e-16,
+      "nfev": 10
+    },
+    {
+      "formulation": "reduced_soft_l1",
+      "start_id": 0,
+      "A": 0.1418658059358674,
+      "beta": 1.4508408029642565,
+      "test_rmse_R_over_u": 0.0002778873615077544,
+      "test_max_abs_R_over_u": 0.002733396684383549,
+      "nfev": 10
+    },
+    {
+      "formulation": "reduced_soft_l1",
+      "start_id": 1,
+      "A": 0.1418658143559841,
+      "beta": 1.450840779540996,
+      "test_rmse_R_over_u": 0.0002778873549077875,
+      "test_max_abs_R_over_u": 0.0027333983433623366,
+      "nfev": 8
+    },
+    {
+      "formulation": "reduced_soft_l1",
+      "start_id": 2,
+      "A": 0.3333333508410577,
+      "beta": 0.9999999710453098,
+      "test_rmse_R_over_u": 9.965600667060731e-09,
+      "test_max_abs_R_over_u": 9.997822569829395e-09,
+      "nfev": 11
+    }
+  ]
+}

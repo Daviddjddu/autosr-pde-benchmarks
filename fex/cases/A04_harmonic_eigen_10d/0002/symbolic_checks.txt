@@ -1,0 +1,4 @@
+For u_a=(a/pi)^(D/4) exp(-a r^2/2),
+(-Delta u_a+r^2 u_a)/u_a = 10*a - r2*(a**2 - 1)
+At a=1 this is 10.
+Integral of [pi^(-D/4) exp(-r^2/2)]^2 in D=10: 1

@@ -1,0 +1,10 @@
+quantity,value
+given_c,1.0511402766738
+normalization_c=I0(0.2)^5,1.051140276673817
+1/c,0.9513478097941153
+normalization_amplitude,0.9513478097940999
+amplitude_mismatch,1.532107773982716e-14
+literal_relative_normalization_error,3.197442310920451e-14
+analytic_exact_mean_psi_squared,1.0
+sample_exact_mean_psi_squared,0.9999985591773042
+exact_max_local_lambda_error,1.7763568394002505e-15

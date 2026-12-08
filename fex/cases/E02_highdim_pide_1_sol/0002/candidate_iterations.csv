@@ -1,0 +1,4 @@
+iteration,candidate_family,residual,terminal_constraint,conclusion
+1,q(x)+c(1-t),-c,automatic,c=0
+2,a(t)q(x)+b(t),a'(t)q+b'(t)+(a(t)-1)F,"a(1)=1, b(1)=0","a=1, b=0"
+3,sum_i a_i(t)x_i^2+sum_i ell_i(t)x_i+c(t),"coefficient matching in x_i^2, x_i, and 1","a_i(1)=1/d, ell_i(1)=c(1)=0","a_i=1/d, ell_i=0, c=0"

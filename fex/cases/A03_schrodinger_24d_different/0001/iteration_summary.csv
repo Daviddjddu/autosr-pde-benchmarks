@@ -1,0 +1,4 @@
+iteration,candidate,result,decision
+1,A exp(b sum cos(x_i)),derivative-fit b=0.041666666666666664,retain separable exponential; set b=1/24
+2,A exp(sum cos(x_i)/24),normalized fits recover |A|=1/3 from 2/3 starts; raw fits do not,avoid local minima; set A=+/-1/3 by exact coefficient matching
+3,+(1/3) exp(sum cos(x_i)/24),integral-target=8.1260551e-54,positive branch selected by M>0

@@ -1,0 +1,1 @@
+max_abs_closed_minus_dense_trapezoid=6.632205895585e-11

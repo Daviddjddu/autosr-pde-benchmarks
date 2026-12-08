@@ -1,0 +1,35 @@
+{
+  "mu": 21.991148575128552,
+  "interior_sample_count": 88638,
+  "boundary_sample_count": 20804,
+  "boundary_counts": {
+    "circle (-0.6,-0.6)": 4000,
+    "circle (0.3,-0.3)": 4000,
+    "circle (0.6,0.6)": 4000,
+    "ellipse (-0.5,0.5)": 4000,
+    "outer bottom": 1201,
+    "outer left": 1201,
+    "outer right": 1201,
+    "outer top": 1201
+  },
+  "iteration_1": {
+    "pde_fitted_amplitude": 1.0,
+    "boundary_fitted_amplitude": 1.0
+  },
+  "iteration_2_best_balanced_params": [
+    1.0,
+    21.991148575128552,
+    21.991148575128552,
+    -3.172305959202186e-16,
+    5.995828714476541e-16,
+    -1.643788271017297e-17
+  ],
+  "iteration_3": {
+    "symbolic_minus_laplacian": "2*mu**2*sin(mu*x_1)*sin(mu*x_2)",
+    "symbolic_pde_residual": "0",
+    "field_rmse": 0.0,
+    "normalized_pde_rmse": 0.0,
+    "boundary_rmse": 0.0,
+    "max_abs_boundary_error": 0.0
+  }
+}

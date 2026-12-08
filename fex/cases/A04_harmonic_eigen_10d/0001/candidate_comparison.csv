@@ -1,0 +1,4 @@
+candidate,a,b,gamma,abs_error_vs_10
+Gaussian: direct Rayleigh,0.999998735958,0,10,7.99005306362e-12
+Gaussian: weighted local-energy collocation,1,0,10,3.33955085807e-13
+Quartic exponent: Rayleigh,1.00000001385,0,10,0

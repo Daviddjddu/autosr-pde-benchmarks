@@ -1,0 +1,9 @@
+quantity,value
+linear_relative_rms_residual,0.32137894367048664
+fitted_beta,0.9999999992651293
+fitted_beta_residual,4.0815107460397044e-10
+bessel_mean_exp_minus_2V,1.6629186833400083
+normalization_amplitude,0.7754690935622117
+qmc_2pow19_mean,1.662915959117154
+qmc_2pow19_absolute_error,2.724222854189051e-06
+fd_best_relative_rms_residual,7.764503751681668e-07

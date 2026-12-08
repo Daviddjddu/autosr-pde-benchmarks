@@ -1,0 +1,4 @@
+candidate eigenvalue above_ground multiplicity decision
+all_ground -0.310828928067041 0 1 reject_ground_state
+excite_x1_strong 0.141065427198656 0.451894355265697 1 SELECTED
+excite_one_weak_coordinate 0.592931172727853 0.903760100794894 9 reject_higher

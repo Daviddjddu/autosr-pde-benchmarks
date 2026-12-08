@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "H01_fokker_planck_5d",
+    "candidate_id": "0003",
+    "direct_reference_rms": 1.7388625564793486e-16,
+    "paper_style_function_rms": 0.0004461076922450596,
+    "paper_reported_function_rms": 0.0291,
+    "eigenvalue_abs_error": 0.0,
+    "paper_reported_eigenvalue_abs_error": 0.00308,
+    "residual_rms": 1.3875641261002787e-16,
+    "source_sha256": "a2b31a4556b0e0060aa6a68f44ff2f15cc6ee15f64255a81d06d39e6fe3dd676"
+  },
+  {
+    "case_id": "H01_fokker_planck_10d",
+    "candidate_id": "0003",
+    "direct_reference_rms": 4.3385755830207655e-16,
+    "paper_style_function_rms": 1.596644860190901e-05,
+    "paper_reported_function_rms": 0.0162,
+    "eigenvalue_abs_error": 0.0,
+    "paper_reported_eigenvalue_abs_error": 0.00358,
+    "residual_rms": 1.2400031515696363e-16,
+    "source_sha256": "ae499fe6479443fbae21e19c16565f3f5c312538e7c8ca20c20e535ec5167434"
+  },
+  {
+    "case_id": "H02_linear_schrodinger_5d",
+    "candidate_id": "0003",
+    "direct_reference_rms": 4.197606397107149e-15,
+    "paper_style_function_rms": 8.608580939834449e-05,
+    "paper_reported_function_rms": 0.00787,
+    "eigenvalue_abs_error": 4.85722573273506e-17,
+    "paper_reported_eigenvalue_abs_error": 0.000884,
+    "residual_rms": 4.6170863765646956e-17,
+    "source_sha256": "73597b8fa19a76a8a7b11933404be5609b918077fc9656c6ab9c28f3940827dd"
+  },
+  {
+    "case_id": "H02_linear_schrodinger_10d",
+    "candidate_id": "0006",
+    "direct_reference_rms": 7.299903887662772e-15,
+    "paper_style_function_rms": 0.0006743664571332157,
+    "paper_reported_function_rms": 0.0119,
+    "eigenvalue_abs_error": 8.326672684688674e-17,
+    "paper_reported_eigenvalue_abs_error": 0.0014,
+    "residual_rms": 8.186565871179473e-17,
+    "source_sha256": "15d77c837dcdf0a777363030171c78a6a7cd93b43857b79b5d879c24afaaec79"
+  },
+  {
+    "case_id": "H03_nonlinear_schrodinger_5d",
+    "candidate_id": "0003",
+    "direct_reference_rms": 0.0,
+    "paper_style_function_rms": 0.00033319301709644494,
+    "paper_reported_function_rms": 0.00807,
+    "eigenvalue_abs_error": 0.0,
+    "paper_reported_eigenvalue_abs_error": 0.00153,
+    "residual_rms": 5.581023894950246e-16,
+    "source_sha256": "04f9d6f7e89dbae7d0f04ad146f92f482f9e35654bacab6b64058e7e5a09aa60"
+  },
+  {
+    "case_id": "H03_nonlinear_schrodinger_10d",
+    "candidate_id": "0003",
+    "direct_reference_rms": 0.0,
+    "paper_style_function_rms": 0.00010429406254686126,
+    "paper_reported_function_rms": 0.0046,
+    "eigenvalue_abs_error": 0.0,
+    "paper_reported_eigenvalue_abs_error": 0.00026,
+    "residual_rms": 4.849578205882155e-16,
+    "source_sha256": "d83194d37de1ae22bfa1d8e57eaa529e8acf1e6ba4c79041c4bf3915b8f6656a"
+  },
+  {
+    "case_id": "H04_doublewell_10d_eigen1",
+    "candidate_id": "0003",
+    "direct_reference_rms": 2.430730280573145e-15,
+    "paper_style_function_rms": 7.796865432470055e-06,
+    "paper_reported_function_rms": 0.00395,
+    "eigenvalue_abs_error": 2.7755575615628914e-16,
+    "paper_reported_eigenvalue_abs_error": 0.00234,
+    "residual_rms": 3.1294135180491406e-16,
+    "source_sha256": "d475a9da2e297d7da655ae0bce67ed1ad63e22d2b7604e8c7fd1083d5f66567b"
+  },
+  {
+    "case_id": "H04_doublewell_10d_eigen2",
+    "candidate_id": "0003",
+    "direct_reference_rms": 3.0153380907494756e-14,
+    "paper_style_function_rms": 0.00032056751542743186,
+    "paper_reported_function_rms": 0.00565,
+    "eigenvalue_abs_error": 1.5543122344752192e-15,
+    "paper_reported_eigenvalue_abs_error": 0.00223,
+    "residual_rms": 3.5623821457207153e-16,
+    "source_sha256": "c677aaf4d6ad731b0a02758eabbf54226f385ba162466d88ba1f3c29e1a7ded5"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen1",
+    "candidate_id": "0002",
+    "direct_reference_rms": 2.253409655644566e-15,
+    "paper_style_function_rms": 0.0006846905809876048,
+    "paper_reported_function_rms": null,
+    "eigenvalue_abs_error": 2.220446049250313e-15,
+    "paper_reported_eigenvalue_abs_error": null,
+    "residual_rms": 2.6137247386879397e-16,
+    "source_sha256": "0531c9a67243c736810f96210cbcaeaa5d89cdb3906258c3bf6d81836fc337e3"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen2",
+    "candidate_id": "0002",
+    "direct_reference_rms": 1.2438002810539125e-14,
+    "paper_style_function_rms": 0.0007199124349302435,
+    "paper_reported_function_rms": null,
+    "eigenvalue_abs_error": 4.884981308350689e-15,
+    "paper_reported_eigenvalue_abs_error": null,
+    "residual_rms": 2.5809804238853977e-16,
+    "source_sha256": "a258446ce33dcaa42dd1fa04ee360b5ffc0f82432cb8ace8ea10e3d7a65cee15"
+  }
+]

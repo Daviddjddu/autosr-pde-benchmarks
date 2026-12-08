@@ -1,0 +1,6 @@
+iteration,model,formulation,parameters,condition_number,max_pde_residual,max_boundary_residual
+1,a*||x||^2+b,direct,a=0.50000000000000067; b=-1.6747067307959943e-14,130.51150217142543,7.815970093361102e-14,8.881784197001252e-15
+1,a*||x||^2+b,dimensionless,a=0.49999999999999989; b=3.5516911384301093e-15,184.19133447277318,1.4210854715202004e-14,1.7763568394002505e-15
+1,a*||x||^2+b,staged PDE then median boundary offset,a=0.5; b=0,nan,0.0,0.0
+2,c+sum(a_i*x_i^2)+sum(ell_i*x_i),dimensionless joint least squares; rank=121,c=-5.666e-15; max|a_i-1/2|=1.443e-15; max|ell_i|=4.892e-16,27.671366139565972,1.4210854715202004e-14,1.5987211554602254e-14
+3,||x||^2/2+c*prod(1-x_i^2),interior PDE on diagonal slice,c=-0; objective_curvature=936872,1.0,0.0,0.0

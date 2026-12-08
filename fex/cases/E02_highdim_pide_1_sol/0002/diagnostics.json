@@ -1,0 +1,15 @@
+{
+  "dimension": 100,
+  "F": 0.39003,
+  "diffusion_contribution": 0.09,
+  "jump_contribution": 0.30002999999999996,
+  "symbolic_radial_residual": "F*(a(t) - 1) + q*Derivative(a(t), t) + Derivative(b(t), t)",
+  "exact_candidate_symbolic_residual": "0",
+  "random_stress_points": 10000,
+  "max_abs_moment_reduced_residual": 0.0,
+  "terminal_max_abs_error": 0.0,
+  "seed": 20261018,
+  "last_mc_jump_error": 3.222379411083054e-07,
+  "last_mc_jump_standard_error": 1.888621360574281e-06,
+  "largest_direct_cancellation_error": 3653271.493462805
+}

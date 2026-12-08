@@ -1,0 +1,6 @@
+candidate,boundary_rmse,boundary_max_abs,pde_max_abs
+iteration_1_raw_joint,5.642001505307052e-15,5.773159728050814e-15,0.0
+iteration_1_dimensionless_balanced,8.514761647631092e-13,8.961720254774264e-13,3.4638958368304884e-13
+iteration_1_staged,0.0,0.0,0.0
+iteration_2_harmonic_affine,0.0,0.0,0.0
+iteration_3_exact,0.0,0.0,0.0

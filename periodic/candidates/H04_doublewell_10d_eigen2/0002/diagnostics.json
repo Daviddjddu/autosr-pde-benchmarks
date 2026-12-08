@@ -1,0 +1,23 @@
+{
+  "fourier_convention": "phi=sum_n c_n exp(i n x), sum|c_n|^2=1, hence integral phi^2=2pi",
+  "candidate_bare": {
+    "rayleigh_energy": 0.25,
+    "relative_residual": 0.8616843969807044
+  },
+  "candidate_first_order": {
+    "rayleigh_energy": 0.14189064250519373,
+    "relative_residual": 0.104043636663857
+  },
+  "candidate_mathieu_fourier": {
+    "lambda_second": 0.14106542719865647,
+    "relative_residual": 7.642565341745875e-15,
+    "strong_ground_energy": -0.26587803386225783,
+    "strong_first_odd_energy": 0.18601632140344398,
+    "weak_ground_energy": -0.004994543800531442,
+    "weak_first_odd_energy": 0.8987655569943466,
+    "strong_excitation_gap": 0.4518943552657018,
+    "weak_excitation_gap": 0.903760100794878,
+    "scipy_characteristic_value_crosscheck": 0.1410654271986564,
+    "crosscheck_absolute_error": 8.326672684688674e-17
+  }
+}

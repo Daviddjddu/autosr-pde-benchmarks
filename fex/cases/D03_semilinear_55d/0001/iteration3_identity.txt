@@ -1,0 +1,7 @@
+For C=(1/55) sum_i cos(x_i) and Q=(1/55^2) sum_i sin(x_i)^2:
+Delta C=-C, |grad C|^2=Q, and Delta exp(C)=exp(C)(-C+Q).
+Therefore -Delta u+u+u^2=(C-Q+1)exp(C)+exp(2C)=f.
+On the whole boundary, u=exp(C)=g.
+If u and v are nonnegative solutions, w=u-v satisfies
+-Delta w+(1+u+v)w=0 with w=0 on the boundary. Since 1+u+v>=1,
+the maximum principle gives w=0, proving uniqueness in the requested class.

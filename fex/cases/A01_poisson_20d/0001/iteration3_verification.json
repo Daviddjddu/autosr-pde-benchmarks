@@ -1,0 +1,20 @@
+{
+  "iteration": 3,
+  "candidate": "u(x) = (1/2) sum_i x_i^2",
+  "free_parameter_count": 0,
+  "symbolic_laplacian": "20",
+  "symbolic_pde_residual": "0",
+  "faces_checked": 40,
+  "all_symbolic_boundary_residuals_zero": true,
+  "uniqueness_argument": "For w=u-g, -Delta w=0 and w=0 on the boundary; the maximum principle gives w=0.",
+  "perturbation_pde_residuals": {
+    "constant_shift": "0",
+    "harmonic_anisotropy": "0",
+    "boundary_preserving_bubble_at_origin": "40*epsilon"
+  },
+  "perturbation_boundary_failures": {
+    "constant_shift": "epsilon on every face",
+    "harmonic_anisotropy": "nonzero on generic boundary points despite zero PDE residual",
+    "boundary_preserving_bubble": "zero on every face"
+  }
+}

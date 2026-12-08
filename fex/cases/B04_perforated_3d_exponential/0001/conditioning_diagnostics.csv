@@ -1,0 +1,7 @@
+family,objective,jacobian_condition_number
+isotropic,direct_u,6.904348143302595
+isotropic,relative_u,1.1459042588563277
+isotropic,linear_log_u,1.1459042588563277
+anisotropic,direct_u,5.478668412426768
+anisotropic,relative_u,1.5926655781860233
+anisotropic,linear_log_u,1.5926655781860233

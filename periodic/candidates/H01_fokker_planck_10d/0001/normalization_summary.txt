@@ -1,0 +1,10 @@
+dimension=10
+sobol_points_per_seed=262144
+sobol_seeds=104729,130363,155921,181081,206369,231677,257053,282793
+bessel_mean_exp_minus_2V=1.662918683340008
+normalization_amplitude=0.7754690935622117
+bessel_last_harmonic=12
+bessel_last_term_abs=4.464e-22
+sobol_exp_mean=1.662921728550775
+sobol_exp_seed_sd=5.559e-05
+sobol_minus_bessel=3.045e-06

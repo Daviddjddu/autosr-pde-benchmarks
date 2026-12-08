@@ -1,0 +1,5 @@
+Final ansatz: u(x)=0.5*sum_i x_i^2
+For every i, d2u/dx_i2=1; hence Delta u=60 and -Delta u=-60=f.
+On every boundary face, u=0.5*sum_i x_i^2=g (indeed, this holds everywhere).
+Direct fitted coefficients: [0.5000000000000007, -1.6747067307959943e-14]
+Dimensionless fitted coefficients: [0.4999999999999999, 3.5516911384301093e-15]

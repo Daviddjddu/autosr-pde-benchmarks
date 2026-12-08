@@ -1,0 +1,9 @@
+{
+  "max_abs_quadrature_residual": 7.98907048403742e-12,
+  "mean_abs_quadrature_residual": 1.3345313752508974e-13,
+  "quadrature_nodes": 80,
+  "x_range_checked": [
+    0.0,
+    1000000.0
+  ]
+}

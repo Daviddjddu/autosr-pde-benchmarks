@@ -1,0 +1,2 @@
+family,constraint_or_equation,result,max_abs_residual
+a(t) x + b(t),b(t)=0; a'(t)=0; a(1)=1,"a(t)=1, b(t)=0",0.0

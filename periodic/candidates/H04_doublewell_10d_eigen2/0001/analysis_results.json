@@ -1,0 +1,16 @@
+{
+  "q_high": 0.75,
+  "q_low": 0.1,
+  "lambda_high_b1": 0.186016321403445,
+  "lambda_low_a0": -0.004994543800531441,
+  "lambda_second_10d": 0.14106542719866205,
+  "lambda_ground_10d": -0.3108289280670408,
+  "spectral_gap": 0.4518943552657029,
+  "next_branch_value": 0.5929311727278532,
+  "next_branch_gap": 0.4518657455291912,
+  "mean_square_high_factor": 1.0,
+  "mean_square_low_factor": 1.0,
+  "max_abs_high_1d_residual": 3.042011087472929e-14,
+  "max_abs_low_1d_residual": 2.6020852139652106e-17,
+  "max_abs_10d_residual_bound": 4.7560448307032593e-14
+}

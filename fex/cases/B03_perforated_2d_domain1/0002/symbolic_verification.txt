@@ -1,0 +1,3 @@
+u = sin(7*pi*x_1)*sin(7*pi*x_2)
+-Delta(u) - f simplifies to: 0
+Boundary trace equals g by direct substitution because u and g are the same expression.

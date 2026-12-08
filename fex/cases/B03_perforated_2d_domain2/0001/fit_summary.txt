@@ -1,0 +1,16 @@
+interior_samples=34935
+boundary_samples=7200
+iteration_1_A_pde=0.99999999999999989
+iteration_1_A_boundary=1.0000000000000002
+iteration_1_A_joint=0.99999999999999989
+iteration_1_joint_condition=1
+iteration_2_coefficients=0.49999999999999983,-0.5
+iteration_2_joint_condition=1.2526789
+iteration_3_coefficients=1,2.9826936762545356e-17,-1.5633348760401694e-17,-1.5030211953568719e-17
+iteration_3_joint_condition=1.66674944
+iteration_3_pde_only_rank=1/4
+symbolic_pde_residual=0
+product_leaf_count=11
+plane_wave_leaf_count=25
+finite_difference_pde_rmse=8.21297625e-06
+finite_difference_pde_max_abs=4.11107286e-05

@@ -1,0 +1,5 @@
+Three-iteration numerical summary
+constant u=2: RMS_s=4.225756088e+01, RMS_volume=4.098835751e+01, max=4.362686041e+01
+best affine coefficients [a,b]: [-6.803204023404642e-18  2.000000000000000e+00], max=3.552713679e-15
+best quartic coefficients [a,b,c]: [1.6425642379042920e-17 2.0000000000000000e+00 1.5225121542138804e-18], max=3.608224830e-15
+number of fitted configurations: 18

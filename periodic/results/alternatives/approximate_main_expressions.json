@@ -1,0 +1,62 @@
+[
+  {
+    "case_id": "H04_doublewell_10d_eigen1",
+    "candidate_id": "0001",
+    "expression_type": "finite exponential Fourier",
+    "direct_reference_rms": 0.0008420486277941157,
+    "eigenvalue_abs_error": 2.4231415386044564e-05,
+    "residual_rms": 0.02932249957598881,
+    "sample_mean_square": 1.0000174480781256,
+    "point_count": 100000,
+    "seed": 20261026,
+    "source": "candidates/H04_doublewell_10d_eigen1/0001/ansatz.md"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen1",
+    "candidate_id": "0001",
+    "expression_type": "finite Fourier",
+    "direct_reference_rms": 7.513314039761419e-08,
+    "eigenvalue_abs_error": 8.197886813832156e-13,
+    "residual_rms": 1.0968154378454092e-05,
+    "sample_mean_square": 1.001369849986824,
+    "point_count": 100000,
+    "seed": 20261026,
+    "source": "candidates/H04_doublewell_1d_eigen1/0001/ansatz.md"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen1",
+    "candidate_id": "0003",
+    "expression_type": "finite Fourier",
+    "direct_reference_rms": 4.3942729252044004e-06,
+    "eigenvalue_abs_error": 1.9623831448711826e-09,
+    "residual_rms": 0.00044777022651549766,
+    "sample_mean_square": 1.00136987365591,
+    "point_count": 100000,
+    "seed": 20261026,
+    "source": "candidates/H04_doublewell_1d_eigen1/0003/ansatz.md"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen2",
+    "candidate_id": "0001",
+    "expression_type": "finite Fourier",
+    "direct_reference_rms": 6.265215537805338e-07,
+    "eigenvalue_abs_error": 4.799760588980462e-11,
+    "residual_rms": 7.698720086750759e-05,
+    "sample_mean_square": 1.0014403453984149,
+    "point_count": 100000,
+    "seed": 20261026,
+    "source": "candidates/H04_doublewell_1d_eigen2/0001/ansatz.md"
+  },
+  {
+    "case_id": "H04_doublewell_1d_eigen2",
+    "candidate_id": "0003",
+    "expression_type": "finite Fourier",
+    "direct_reference_rms": 6.265215537857847e-07,
+    "eigenvalue_abs_error": 4.799938224664402e-11,
+    "residual_rms": 7.69872008673256e-05,
+    "sample_mean_square": 1.0014403453984162,
+    "point_count": 100000,
+    "seed": 20261026,
+    "source": "candidates/H04_doublewell_1d_eigen2/0003/ansatz.md"
+  }
+]

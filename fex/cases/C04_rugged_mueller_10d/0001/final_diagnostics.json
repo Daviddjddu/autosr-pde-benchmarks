@@ -1,0 +1,15 @@
+{
+  "selected": "quartic_plus_potential_and_rugged_correctors",
+  "reference_grid": "321 x 321",
+  "evaluation_points": 92233,
+  "rmse_vs_321_grid": 0.011367514373221551,
+  "mae_vs_321_grid": 0.007793583930290039,
+  "max_abs_vs_321_grid": 0.0674991851094987,
+  "coarse_251_vs_321_rmse": 0.0002742431995671247,
+  "pde_rms": 105.7462221974638,
+  "pde_median_abs": 41.619304048882654,
+  "relative_pde_rms": 0.5029491174913454,
+  "random_sample_min": 0.0007296634895379306,
+  "random_sample_max": 0.9999456124132035,
+  "boundary_and_neumann": "exact analytically"
+}

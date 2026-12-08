@@ -1,0 +1,8 @@
+{
+  "lambda": -0.05468986081636227,
+  "lambda_reference": -0.05401893053632637,
+  "lambda_abs_error": 0.0006709302800358974,
+  "rayleigh_quotient": -0.053913635277883044,
+  "relative_l2_error": 0.00564359937556101,
+  "pde_residual_l2": 0.02000670333047233
+}

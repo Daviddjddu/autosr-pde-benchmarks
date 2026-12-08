@@ -1,0 +1,5 @@
+candidate_parameter,direct_residual_fit,direct_rmse,log_x_balanced_fit,log_x_balanced_rmse
+linear: u=[1+a(1-t)]x,0.0,0.0,0.0,0.0
+affine: u=[1+a(1-t)]x+b(1-t) [a],0.0,0.0,0.0,0.0
+affine: u=[1+a(1-t)]x+b(1-t) [b],0.0,0.0,0.0,0.0
+quadratic: u=x+c(1-t)x^2,0.0,0.0,0.0,0.0

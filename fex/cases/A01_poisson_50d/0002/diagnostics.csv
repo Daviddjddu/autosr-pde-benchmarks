@@ -1,0 +1,11 @@
+metric,value
+dimension,50
+interior_samples,10000
+boundary_samples,10000
+max_abs_PDE_residual_proposed,0
+max_abs_boundary_error_proposed,0
+radial_A,0
+radial_B,0.5
+radial_PDE_error,0
+bubble_laplacian_RMS,2.6363616160810191e-06
+bubble_laplacian_max_abs,0.00018657559438359041

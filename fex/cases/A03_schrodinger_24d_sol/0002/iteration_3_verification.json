@@ -1,0 +1,21 @@
+{
+  "dimension": 24,
+  "seed": 20261018,
+  "sample_size": 100000,
+  "one_dim_integral": 2.0714009455647138,
+  "quadrature_error_estimate": 2.2997170229962658e-14,
+  "target_m": 0.7735687785492119,
+  "positive_solution_factorized_mean": 0.7735687785492119,
+  "negative_branch_mean": -0.7735687785492119,
+  "monte_carlo_mean": 0.7735890400240552,
+  "monte_carlo_standard_error": 6.911944576723614e-05,
+  "mean_z_score": 0.29313711385177227,
+  "pde_residual_rmse": 1.3705297410275684e-16,
+  "pde_residual_max_abs": 4.440892098500626e-16,
+  "u_min_sample": 0.6788047243949603,
+  "u_max_sample": 0.8651448143497045,
+  "theoretical_u_range_on_closed_cube": [
+    0.5721752331829678,
+    0.9060939428196817
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "candidate": "psi=c^(-1) exp(sum_i cos(x_i)/d), lambda=-3",
+  "c_given": 1.0511402766738,
+  "c_from_normalization": 1.051140276673817,
+  "c_absolute_difference": 1.687538997430238e-14,
+  "analytic_normalization_mean_psi_squared_using_given_c": 1.0000000000000322,
+  "sample_normalization_mean_psi_squared": 0.9989972177749684,
+  "fitted_lambda": -3.000000000000039,
+  "lambda_absolute_error_from_minus_3": 3.907985046680551e-14,
+  "residual_rms": 1.7707196473944493e-14,
+  "residual_max_abs": 2.8066438062523957e-13,
+  "ground_state_perturbation_checks": [
+    {
+      "epsilon": 0.05,
+      "normalization_mean_u_squared": 1.0,
+      "energy_gap_per_unit_volume": 0.0020573909947636903
+    },
+    {
+      "epsilon": 0.15,
+      "normalization_mean_u_squared": 0.9999999999999999,
+      "energy_gap_per_unit_volume": 0.017720393799525915
+    },
+    {
+      "epsilon": 0.3,
+      "normalization_mean_u_squared": 0.9999999999999998,
+      "energy_gap_per_unit_volume": 0.06489471843577077
+    },
+    {
+      "epsilon": 0.6,
+      "normalization_mean_u_squared": 0.9999999999999999,
+      "energy_gap_per_unit_volume": 0.20356555316710706
+    }
+  ],
+  "samples": 250000,
+  "seed": 20261027
+}

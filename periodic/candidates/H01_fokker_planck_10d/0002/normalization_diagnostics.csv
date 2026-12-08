@@ -1,0 +1,13 @@
+quantity,value
+sobol_points,262144
+Z_fourier_bessel_m30,1.662918683340008
+A_fourier_bessel_m30,0.7754690935622118
+last_abs_series_term,2.4844603235920178e-95
+Z_sobol,1.6629383578219366
+Z_sobol_batch_se,0.0004743998110739373
+A_sobol,0.7754645062010138
+normalization_relative_difference,1.1831295255523588e-05
+V_min_sample,-0.9999999996144695
+V_max_sample,0.9999999989865456
+psi_min_sample,0.2852791370745088
+psi_max_sample,2.1079435447490913

@@ -1,0 +1,21 @@
+{
+  "constant_baseline": {
+    "uniform_rmse": 42.257641456150104,
+    "volume_rmse": 40.988358692562535,
+    "max_abs_residual": 43.62686040784702,
+    "boundary_error": 0.0,
+    "min_u": 2.0,
+    "max_u": 2.0
+  },
+  "exact_candidate": {
+    "uniform_rmse": 0.0,
+    "volume_rmse": 0.0,
+    "max_abs_residual": 0.0,
+    "boundary_error": 0.0,
+    "min_u": 0.0,
+    "max_u": 2.0
+  },
+  "rich_max_abs_coefficient": 5.973102491676867e-10,
+  "rich_median_abs_coefficient": 8.199481748354623e-17,
+  "number_of_rich_fits": 12
+}

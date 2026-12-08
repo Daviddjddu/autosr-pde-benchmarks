@@ -1,0 +1,40 @@
+{
+  "iteration": 1,
+  "candidate": "u(x) = a sum_i x_i^2 + c",
+  "dimension": 20,
+  "seed": 20261018,
+  "training_boundary_points": 4000,
+  "test_boundary_points": 10000,
+  "formulations": {
+    "raw_joint": {
+      "a": 0.49999999999999956,
+      "c": 1.88281336199967e-15,
+      "matrix_rank": 2,
+      "condition_number": 39.37589221278764,
+      "max_abs_boundary_residual": 3.552713678800501e-15,
+      "pde_residual": 1.7763568394002505e-14,
+      "test_boundary_rmse": 1.578168654443202e-15,
+      "test_boundary_max_abs": 3.552713678800501e-15
+    },
+    "dimensionless_joint": {
+      "a": 0.5000000000000062,
+      "c": -1.307391398582137e-14,
+      "matrix_rank": 2,
+      "condition_number": 37.592853682603646,
+      "max_abs_boundary_residual": 6.306066779870889e-14,
+      "pde_residual": -2.4868995751603507e-13,
+      "test_boundary_rmse": 3.352052265780458e-14,
+      "test_boundary_max_abs": 6.572520305780927e-14
+    },
+    "boundary_then_pde_check": {
+      "a": 0.5,
+      "c": -9.608640994365435e-17,
+      "matrix_rank": 2,
+      "condition_number": 43.461949013733204,
+      "max_abs_boundary_residual": 0.0,
+      "pde_residual": 0.0,
+      "test_boundary_rmse": 0.0,
+      "test_boundary_max_abs": 0.0
+    }
+  }
+}

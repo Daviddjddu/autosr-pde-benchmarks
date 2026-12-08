@@ -1,0 +1,127 @@
+{
+  "ansatz": "psi_a(x)=I0(2a)^(-d/2) exp(a sum_i cos(x_i))",
+  "fits": [
+    {
+      "formulation": "absolute_pde",
+      "start_a": 0.0,
+      "start_lambda": -3.0,
+      "a": 0.10000000000000246,
+      "amplitude": 0.9513478097940957,
+      "lambda": -3.0000000000000444,
+      "absolute_pde_residual_rms": 7.190090908170415e-15,
+      "jacobian_condition_number": 9.886838484572554,
+      "optimality": 2.9857576460511923e-09,
+      "function_evaluations": 7
+    },
+    {
+      "formulation": "absolute_pde",
+      "start_a": 0.05,
+      "start_lambda": -3.0,
+      "a": 0.10000000000000234,
+      "amplitude": 0.9513478097940947,
+      "lambda": -3.0000000000000417,
+      "absolute_pde_residual_rms": 2.5355181456553306e-15,
+      "jacobian_condition_number": 9.886838646633697,
+      "optimality": 1.8750839776610088e-10,
+      "function_evaluations": 6
+    },
+    {
+      "formulation": "absolute_pde",
+      "start_a": 0.2,
+      "start_lambda": -2.0,
+      "a": 0.10000000000000234,
+      "amplitude": 0.9513478097940947,
+      "lambda": -3.0000000000000404,
+      "absolute_pde_residual_rms": 2.6766473340878006e-15,
+      "jacobian_condition_number": 9.886838646633695,
+      "optimality": 3.959656327081364e-10,
+      "function_evaluations": 8
+    },
+    {
+      "formulation": "divided_by_psi",
+      "start_a": 0.0,
+      "start_lambda": -3.0,
+      "a": 0.10000000000000232,
+      "amplitude": 0.9513478097940957,
+      "lambda": -3.0000000000000386,
+      "absolute_pde_residual_rms": 2.717146850706609e-15,
+      "jacobian_condition_number": 7.424688148560331,
+      "optimality": 4.7875925446305436e-11,
+      "function_evaluations": 7
+    },
+    {
+      "formulation": "divided_by_psi",
+      "start_a": 0.05,
+      "start_lambda": -3.0,
+      "a": 0.1000000000000024,
+      "amplitude": 0.9513478097940947,
+      "lambda": -3.0000000000000404,
+      "absolute_pde_residual_rms": 2.746218326019636e-15,
+      "jacobian_condition_number": 7.4246881745447215,
+      "optimality": 1.4756640354107645e-10,
+      "function_evaluations": 6
+    },
+    {
+      "formulation": "divided_by_psi",
+      "start_a": 0.2,
+      "start_lambda": -2.0,
+      "a": 0.10000000000000263,
+      "amplitude": 0.9513478097940947,
+      "lambda": -3.000000000000044,
+      "absolute_pde_residual_rms": 5.753648468993542e-15,
+      "jacobian_condition_number": 7.424688145924096,
+      "optimality": 1.641772939819939e-09,
+      "function_evaluations": 7
+    },
+    {
+      "formulation": "robust_absolute_soft_l1",
+      "start_a": 0.0,
+      "start_lambda": -3.0,
+      "a": 0.10000000000000225,
+      "amplitude": 0.9513478097940957,
+      "lambda": -3.000000000000038,
+      "absolute_pde_residual_rms": 2.6449871926816882e-15,
+      "jacobian_condition_number": 9.886838646945693,
+      "optimality": 4.230436372776624e-10,
+      "function_evaluations": 11
+    },
+    {
+      "formulation": "robust_absolute_soft_l1",
+      "start_a": 0.05,
+      "start_lambda": -3.0,
+      "a": 0.10000000000004354,
+      "amplitude": 0.951347809794056,
+      "lambda": -3.000000000000036,
+      "absolute_pde_residual_rms": 3.9361066651040527e-13,
+      "jacobian_condition_number": 9.886838991259964,
+      "optimality": 9.036874851194267e-08,
+      "function_evaluations": 10
+    },
+    {
+      "formulation": "robust_absolute_soft_l1",
+      "start_a": 0.2,
+      "start_lambda": -2.0,
+      "a": 0.1000000000024461,
+      "amplitude": 0.9513478097917826,
+      "lambda": -2.9999999999994844,
+      "absolute_pde_residual_rms": 2.3248298771339314e-11,
+      "jacobian_condition_number": 9.886838810309778,
+      "optimality": 5.336622996911841e-06,
+      "function_evaluations": 16
+    }
+  ],
+  "best_fit": {
+    "formulation": "absolute_pde",
+    "start_a": 0.05,
+    "start_lambda": -3.0,
+    "a": 0.10000000000000234,
+    "amplitude": 0.9513478097940947,
+    "lambda": -3.0000000000000417,
+    "absolute_pde_residual_rms": 2.5355181456553306e-15,
+    "jacobian_condition_number": 9.886838646633697,
+    "optimality": 1.8750839776610088e-10,
+    "function_evaluations": 6
+  },
+  "samples": 60000,
+  "seed": 20261026
+}

@@ -1,0 +1,14 @@
+Iteration 3: explicit closed form
+F(A)=-116.35951911575275
+F(R)=28.538232319904921
+denominator=144.89775143565765
+q(A)=1
+q(R)=0
+q range=[0, 1]
+largest forward difference=-0.00017835323497758515
+symbolic Lq=0
+max |closed form - solve_bvp|=9.6624097611908155e-16
+max interior finite-difference |Lq|=0.0062753705970450824
+finite-difference observed orders=[1.7442 1.8692 1.9339 1.9668]
+BVP mesh nodes=10894
+Conclusion: retain the closed form, with the integral ratio as the most transparent and numerically robust primary representation.

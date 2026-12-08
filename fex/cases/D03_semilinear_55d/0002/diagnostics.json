@@ -1,0 +1,13 @@
+{
+  "dimension": 55,
+  "seed": 20261018,
+  "boundary_sample_count": 2000,
+  "interior_sample_count": 300,
+  "boundary_identity_max_abs": 0.0,
+  "analytic_residual_max_abs": 3.552713678800501e-15,
+  "sampled_u_min": 2.399163733607037,
+  "sampled_u_max": 2.5515244406391835,
+  "domainwide_u_lower_bound": 1.7165256995489035,
+  "domainwide_u_upper_bound": 2.718281828459045,
+  "fd_observed_order": 1.9993026787770232
+}

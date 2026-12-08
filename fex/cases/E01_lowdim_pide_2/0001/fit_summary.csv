@@ -1,0 +1,6 @@
+family,formulation,parameters,rms_residual,max_abs_residual,cost,success,optimality
+linear exact: u=x,pointwise analytic cancellation,none,0.0,0.0,0.0,True,0.0
+affine: (1+c(1-t))*x+b(1-t),direct PIDE residual,[ 2.650994749224e-18 -9.494800157514e-18],3.218336366107578e-18,1.3877787807814457e-17,1.2952290051245868e-32,True,2.2385020318493598e-15
+affine: (1+c(1-t))*x+b(1-t),residual/(1+x),[-1.269075620938e-17  3.819248313996e-18],6.606469734640874e-19,3.819248313996164e-18,5.029601801448805e-34,True,2.7414895362599e-16
+quadratic: (1+c(1-t))*x+d(1-t)*x^2,direct PIDE residual,[ 4.492147418715e-18 -2.199262731313e-18],0.0,0.0,0.0,True,0.0
+quadratic: (1+c(1-t))*x+d(1-t)*x^2,residual/(1+x),[-3.208099237417e-18  1.549691444755e-18],0.0,0.0,0.0,True,0.0

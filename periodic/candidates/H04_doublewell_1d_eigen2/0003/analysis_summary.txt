@@ -1,0 +1,15 @@
+Reference lambda b1(2.5): -2.0763315058288
+SciPy Mathieu b1(2.5):       -2.07633150582879
+Selected 5-term lambda:      -2.0763315057808
+Selected coefficients in sqrt(2) sine basis: array([ 9.74229736e-01, -2.24591716e-01,  2.08311852e-02, -1.02111452e-03,
+        3.07282020e-05])
+Selected explicit scale C:   1.37776890591099
+Selected ratio r3:           -0.230532602312321
+Selected ratio r5:           0.0213822104406381
+Selected ratio r7:           -0.00104812497451265
+Selected ratio r9:           3.15410224402997e-05
+Selected wave RMS error:     6.25088564e-07
+Selected wave max error:     9.24641304e-07
+Selected lambda error:       4.79953854e-11
+Selected PDE residual RMS:   7.6820505e-05
+Selected PDE residual max:   0.000108645774

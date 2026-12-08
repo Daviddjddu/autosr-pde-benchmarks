@@ -1,0 +1,11 @@
+{
+  "dimension": 100,
+  "seed": 20261018,
+  "validation_interior_count": 5000,
+  "validation_boundary_count": 3500,
+  "exact_max_abs_pde_residual": 0.0,
+  "exact_rms_pde_residual": 0.0,
+  "exact_max_abs_boundary_residual": 0.0,
+  "exact_rms_boundary_residual": 0.0,
+  "fitted_normalized_residual_l2": 9.839100516610302e-17
+}

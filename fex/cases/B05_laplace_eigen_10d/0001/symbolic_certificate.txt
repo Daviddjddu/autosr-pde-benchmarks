@@ -1,0 +1,8 @@
+1D normalized factor: sqrt(2)*sin(pi*x)
+1D norm squared: 1
+1D equation residual: 0
+10D product amplitude: 32
+10D norm squared: 1
+10D eigenvalue: 10*pi**2
+Interior sign: positive because sin(pi*x)>0 for 0<x<1.
+Boundary trace: zero because a sine factor vanishes when any x_i is 0 or 1.

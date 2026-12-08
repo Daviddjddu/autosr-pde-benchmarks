@@ -1,0 +1,6 @@
+branch,eigenvalue,multiplicity
+ground: c0(high) c0(low)^9,-0.3108289280670408,1
+candidate: s1(high) c0(low)^9,0.1410654271986564,1
+weak excitation: c0(high) s1(low) c0(low)^8,0.5929311727278532,9
+weak cosine: c0(high) c1(low) c0(low)^8,0.7928999286968991,9
+high cosine: c1(high) c0(low)^9,1.6280248915441289,1

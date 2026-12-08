@@ -1,0 +1,10 @@
+normalization_Z=87.48432225035215
+quadrature_Z_error_estimate=9.713e-13
+max_integral_vs_independent_BVP_error=5.274e-14
+max_analytic_PDE_residual=2.220e-16
+max_symmetry_error=7.772e-16
+endpoint_values=0,1
+range_on_grid=0,1
+minimum_derivative=0.0114306195016099
+transverse_first_derivatives=0 (by construction)
+transverse_second_derivatives=0 (by construction)

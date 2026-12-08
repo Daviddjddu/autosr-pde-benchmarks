@@ -1,0 +1,12 @@
+{
+  "dimension": 55,
+  "seed": 20261020,
+  "evaluated_points": 200005,
+  "analytic_pde_rmse": 1.0849682693615832e-15,
+  "analytic_pde_max_abs": 3.552713678800501e-15,
+  "boundary_max_abs": 0.0,
+  "observed_u_min": 1.716525699548903,
+  "observed_u_max": 2.718281828459045,
+  "proven_u_lower_bound": 1.7165256995489035,
+  "proven_u_upper_bound": 2.718281828459045
+}

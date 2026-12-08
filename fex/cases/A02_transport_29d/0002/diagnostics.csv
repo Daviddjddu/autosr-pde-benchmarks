@@ -1,0 +1,4 @@
+candidate,omega,max_abs_pde_residual,rms_pde_residual,max_abs_fd_residual,max_abs_initial_error
+A: static trace (omega=0),0,22.7765450182,16.1467045991,22.7765450184,0
+B: half-speed wave (omega=0.5),0.5,11.3882712263,8.08192222862,11.3882712259,0
+C: constrained wave (omega=1),1,0,0,2.05743333481e-09,0

@@ -1,0 +1,4 @@
+check,rmse,relative_l2,max_abs
+analytic_PDE,0.0,0.0,0.0
+boundary_cube,0.0,0.0,0.0
+boundary_spheres,0.0,0.0,0.0

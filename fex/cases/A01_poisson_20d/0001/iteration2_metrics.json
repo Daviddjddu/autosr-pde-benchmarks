@@ -1,0 +1,41 @@
+{
+  "iteration": 2,
+  "candidate": "u(x) = c + sum_i l_i x_i + sum_i q_i x_i^2",
+  "dimension": 20,
+  "seed": 20261018,
+  "parameter_count": 41,
+  "training_boundary_points": 8000,
+  "test_boundary_points": 20000,
+  "formulations": {
+    "raw_joint": {
+      "matrix_rank": 41,
+      "condition_number": 12.322404738019769,
+      "constant": 3.5345645680391655e-15,
+      "max_abs_linear_coefficient": 5.117434254131581e-16,
+      "max_abs_quadratic_error": 9.43689570931383e-16,
+      "pde_residual": 7.105427357601002e-15,
+      "test_boundary_rmse": 2.2467276975728877e-15,
+      "test_boundary_max_abs": 6.217248937900877e-15
+    },
+    "relative_joint": {
+      "matrix_rank": 41,
+      "condition_number": 11.615832099529191,
+      "constant": 4.8418081304345685e-15,
+      "max_abs_linear_coefficient": 8.881784197001252e-16,
+      "max_abs_quadratic_error": 9.992007221626409e-16,
+      "pde_residual": 1.7763568394002505e-14,
+      "test_boundary_rmse": 1.5989293087265798e-15,
+      "test_boundary_max_abs": 5.329070518200751e-15
+    },
+    "boundary_then_pde_check": {
+      "matrix_rank": 41,
+      "condition_number": 13.013873964147889,
+      "constant": -1.3380243751894337e-15,
+      "max_abs_linear_coefficient": 4.440892098500626e-16,
+      "max_abs_quadratic_error": 9.992007221626409e-16,
+      "pde_residual": -7.105427357601002e-15,
+      "test_boundary_rmse": 1.014875022119057e-15,
+      "test_boundary_max_abs": 5.329070518200751e-15
+    }
+  }
+}

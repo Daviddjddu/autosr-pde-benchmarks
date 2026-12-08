@@ -1,0 +1,88 @@
+{
+  "temperature": 0.2,
+  "beta": 5.0,
+  "shifted_flux_normalization": 0.5894647265737843,
+  "unshifted_flux_normalization": 87.48432225035187,
+  "exact_center_slope": 1.69645435073345,
+  "exact_endpoint_slope": 0.011430619501609934,
+  "symmetry_max_abs_error": 5.10702591327572e-15,
+  "tanh_fits": {
+    "direct_l2": {
+      "kappa": 3.3712912237926846,
+      "objective": 0.0014541005046279482
+    },
+    "log_flux_l2": {
+      "kappa": 3.2245241957310373,
+      "objective": 0.1318505083302642
+    },
+    "direct_linf": {
+      "kappa": 3.3740840240966548,
+      "objective": 0.06570822247832742
+    }
+  },
+  "quartic_fits": {
+    "direct_l2": {
+      "parameters": [
+        5.0,
+        -10.0
+      ],
+      "cost": 3.589053213199834e-33,
+      "jacobian_condition": 5.9768424076563065
+    },
+    "direct_soft_l1": {
+      "parameters": [
+        5.000000089540473,
+        -10.000000013413068
+      ],
+      "cost": 0.0,
+      "jacobian_condition": 5.9768422976193305
+    },
+    "log_flux_l2": {
+      "parameters": [
+        5.0,
+        -10.0
+      ],
+      "cost": 4.377003877007327e-32,
+      "jacobian_condition": 4.982662346246664
+    }
+  },
+  "candidate_metrics": {
+    "iteration_1_linear": {
+      "pde_rmse": 0.5519834538539607,
+      "pde_max_abs": 0.76980028125,
+      "q_min": 0.0,
+      "q_max": 1.0,
+      "min_derivative": 0.5,
+      "max_abs_error_vs_exact": 0.24868990010152836
+    },
+    "iteration_2_tanh_direct_l2": {
+      "pde_rmse": 0.03813266978101518,
+      "pde_max_abs": 0.06630712993639659,
+      "q_min": 0.0,
+      "q_max": 1.0,
+      "min_derivative": 0.00795354090886309,
+      "max_abs_error_vs_exact": 0.008811028027034928
+    },
+    "iteration_3_quartic_flux": {
+      "pde_rmse": 5.990870732372577e-17,
+      "pde_max_abs": 3.3306690738754696e-16,
+      "q_min": 0.0,
+      "q_max": 1.0,
+      "min_derivative": 0.011430619501609937,
+      "max_abs_error_vs_exact": 1.1102230246251565e-16
+    },
+    "final_exact": {
+      "pde_rmse": 2.5457569137400675e-17,
+      "pde_max_abs": 1.1102230246251565e-16,
+      "q_min": 0.0,
+      "q_max": 1.0,
+      "min_derivative": 0.011430619501609934,
+      "max_abs_error_vs_exact": 0.0
+    }
+  },
+  "transverse_check": {
+    "seed": 20261018,
+    "points": 10000,
+    "max_abs_10d_residual": 1.1102230246251565e-16
+  }
+}

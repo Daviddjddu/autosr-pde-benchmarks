@@ -1,0 +1,5 @@
+stage,a,c,gamma_or_energy,residual_rms
+local-energy residual fit,0.999999995470107,0.0,10.0,2.025829752202941e-08
+Gaussian Rayleigh minimization,0.9999999844284575,0.0,10.0,6.963805567633939e-08
+Gaussian times (1+c r^2),1.000116773350493,5.840750958778999e-05,10.000000000000025,
+analytic final Gaussian,1.0,0.0,10.0,0.0

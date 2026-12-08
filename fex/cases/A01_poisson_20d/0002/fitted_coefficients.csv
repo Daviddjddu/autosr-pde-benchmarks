@@ -1,0 +1,6 @@
+candidate,a,c,max_abs_b
+iteration_1_raw_joint,0.5,-5.6690763194922056e-15,
+iteration_1_dimensionless_balanced,0.5000000000000087,7.876199692447017e-13,
+iteration_1_staged,0.5,0.0,
+iteration_2_harmonic_affine,0.5,0.0,0.0
+iteration_3_exact,0.5,0.0,0.0

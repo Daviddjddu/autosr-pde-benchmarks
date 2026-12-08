@@ -1,0 +1,4 @@
+iteration,coefficients,pde_rmse,pde_max_abs,boundary_rmse,boundary_max_abs
+1: scaled eigenfunction,a=0.99999999999999967,1.6329889163629922e-13,1.6373095583150426e-13,3.2647046695852236e-14,3.265383708445903e-14
+2: boundary-safe radial correction,b=0,0.0,0.0,0.0,0.0
+3: two-term radial correction,"b=0; c=0; normalized=(0,0)",0.0,0.0,0.0,0.0

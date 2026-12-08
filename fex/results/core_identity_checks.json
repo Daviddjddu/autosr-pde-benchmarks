@@ -1,0 +1,27 @@
+{
+  "method": "exact symbolic differentiation at actual dimension",
+  "sympy_version": "1.12",
+  "solver_runs_performed": false,
+  "checks": [
+    {
+      "case": "Poisson 20D",
+      "pde_identity": "0",
+      "boundary_difference": "0"
+    },
+    {
+      "case": "Poisson 50D",
+      "pde_identity": "0",
+      "boundary_difference": "0"
+    },
+    {
+      "case": "Transport 29D",
+      "pde_identity": "0",
+      "initial_difference": "0"
+    },
+    {
+      "case": "Nonlinear Schrodinger 24D",
+      "pde_identity": "0",
+      "mass_check": "not rerun; archived high-precision quadrature"
+    }
+  ]
+}

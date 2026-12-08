@@ -1,0 +1,9 @@
+metric,value
+direct_PDE_c,0.5000000000000007
+boundary_c,0.5
+joint_PDE_c,0.5000000000000007
+joint_correction_a,4.329988787360005e-12
+max_abs_PDE_residual,6.394884621840902e-14
+max_abs_boundary_residual,1.5987211554602254e-14
+joint_design_condition_number,1507506.5725150637
+correction_column_max_abs,0.0010367970550327875

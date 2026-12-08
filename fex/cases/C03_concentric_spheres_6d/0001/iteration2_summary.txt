@@ -1,0 +1,8 @@
+Iteration 2: integrating-factor quadrature ansatz
+normalizer=144.89775143565771
+q(A)=1
+q(R)=0
+q range=[0, 1]
+largest forward difference=-0.00035670649430299961
+max analytic |Lq|=9.9475983006414026e-14
+Conclusion: exact up to floating-point roundoff, monotone, and bounded.

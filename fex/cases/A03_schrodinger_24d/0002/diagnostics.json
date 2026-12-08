@@ -1,0 +1,37 @@
+{
+  "dimension": 24,
+  "seed": 20261018,
+  "sample_count": 100000,
+  "target_mean_m": 0.7735687785492119,
+  "candidate_results": {
+    "iteration_1_constant_mean_matched": {
+      "formula": "u=A, A=m",
+      "metrics": {
+        "rms_residual": 0.6444654624688524,
+        "max_abs_residual": 0.8511225086113657,
+        "mean_abs_residual": 0.6425622327683433
+      },
+      "mean": 0.7735687785492119
+    },
+    "iteration_2_unscaled_exponential": {
+      "formula": "u=exp(C)",
+      "metrics": {
+        "rms_residual": 11.177092400287046,
+        "max_abs_residual": 15.540953773769115,
+        "mean_abs_residual": 11.13731796280284
+      },
+      "mean": 2.320706335647636
+    },
+    "iteration_3_exact_exponential": {
+      "formula": "u=(1/3) exp(C)",
+      "metrics": {
+        "rms_residual": 1.388764308891981e-16,
+        "max_abs_residual": 4.440892098500626e-16,
+        "mean_abs_residual": 8.679057472704699e-17
+      },
+      "mean": 0.7735687785492119
+    }
+  },
+  "amplitude_identity": "R[A exp(C)] = A (A^2 - 1/9) exp(3C)",
+  "mean_identity": "mean[A exp(C)] = A*(0.5*integral_-1^1 exp(cos(s)/24) ds)^24"
+}

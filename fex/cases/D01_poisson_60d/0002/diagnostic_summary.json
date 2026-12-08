@@ -1,0 +1,22 @@
+{
+  "dimension": 60,
+  "seed": 20261018,
+  "samples": {
+    "boundary": 8000,
+    "interior": 4000
+  },
+  "diagonal_condition_number": 55.3572375032393,
+  "diagonal_max_coefficient_error": 2.015054789694659e-14,
+  "diagonal_intercept_abs": 4.027028412340386e-15,
+  "diagonal_max_boundary_abs_error": 4.263256414560601e-14,
+  "diagonal_pde_abs_error": 2.842170943040401e-14,
+  "noise_sigma": 1e-08,
+  "max_diagonal_coefficient_std_under_noise": 5.135551180688731e-10,
+  "intercept_std_under_noise": 1.1808023274865879e-10,
+  "correction_fit_random_only": -0.0,
+  "correction_fit_with_center": -0.0,
+  "max_random_abs_correction_operator": 2.4507362476494252e-06,
+  "correction_operator_at_center": 120.0,
+  "exact_ansatz_boundary_error": 0.0,
+  "exact_ansatz_pde_error": 0.0
+}

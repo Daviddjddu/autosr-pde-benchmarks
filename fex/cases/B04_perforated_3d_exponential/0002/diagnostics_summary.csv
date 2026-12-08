@@ -1,0 +1,12 @@
+metric,value
+boundary_points,6000
+interior_points,20000
+boundary_max_absolute_error,0
+boundary_max_relative_error,0
+pde_rms_normalized_residual,0
+pde_max_normalized_residual,0
+finite_difference_pde_rms_normalized_residual,7.8189004469016174e-11
+finite_difference_pde_max_normalized_residual,6.1456507610640138e-10
+minimum_sampled_clearance,2.158500727045265e-06
+minimum_radius,0.060027752381995564
+maximum_radius,0.11933724470774396

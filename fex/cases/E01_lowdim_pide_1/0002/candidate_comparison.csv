@@ -1,0 +1,4 @@
+loop,family,reduced_equation,solution,free_parameters
+1,a(t) x,"a'(t)=0, a(1)=1",a(t)=1,0
+2,a(t) x + b(t),"a'(t)=b'(t)=0, (a(1),b(1))=(1,0)","a(t)=1, b(t)=0",0
+3,x + c(t) x^2,"c'(t)+0.133052299946 c(t)=0, c(1)=0",c(t)=0,0

@@ -1,0 +1,9 @@
+Exact candidate: u(x) = exp(C(x))/3.
+Identities: Delta C=-C; |grad C|^2=Q; Delta exp(C)=exp(C)(-C+Q).
+Thus -Delta u=exp(C)(C-Q)/3.
+u^3=exp(3C)/27; V*u=-exp(3C)/27+exp(C)(Q-C)/3.
+All three PDE terms sum exactly to zero.
+1D quadrature error estimate: 2.300e-14.
+Gauss-Legendre and adaptive-quadrature evaluations of m: 0.77356877854921191 and 0.77356877854921191.
+Target m and exact mean: 0.77356877854921191 and 0.77356877854921191.
+Absolute mean-constraint discrepancy: 0.000e+00.

@@ -1,0 +1,4 @@
+iteration,amplitude,kx_over_mu,ky_over_mu,pde_rmse,pde_max_abs,boundary_rmse,boundary_max_abs
+1_raw_anisotropic_fit,1.0,1.0,1.0,0.0,0.0,0.0,0.0
+2_scaled_robust_symmetric_fit,0.9999999999999999,1.0,1.0,7.013547160997614e-14,1.1368683772161603e-13,4.827695124041673e-17,1.1102230246251565e-16
+3_exact_parameter_free,1.0,1.0,1.0,0.0,0.0,0.0,0.0

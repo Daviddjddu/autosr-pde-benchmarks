@@ -1,0 +1,10 @@
+{
+  "ansatz": "psi(x)=1",
+  "lambda_least_squares": -2.948639155788118,
+  "normalization_mean_psi_squared": 1.0,
+  "residual_rms": 0.6845138617698732,
+  "residual_mae": 0.532717099370249,
+  "residual_max_abs": 4.709814595231508,
+  "samples": 200000,
+  "seed": 20261026
+}

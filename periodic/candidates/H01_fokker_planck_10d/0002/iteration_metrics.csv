@@ -1,0 +1,6 @@
+ansatz_or_fit,lambda_or_beta,residual_rmse,max_abs_residual
+constant,-1.8795060449617871e-06,0.5701453706871922,1.090685569778797
+"exp(-beta V), raw residual",0.9999997183035819,2.0179573761751133e-07,nan
+"exp(-beta V), relative residual",1.0000016458798655,1.0780750534285662e-06,nan
+"exp(-beta V), robust relative residual",1.0,0.0,nan
+exact exp(-V),1.0,0.0,0.0

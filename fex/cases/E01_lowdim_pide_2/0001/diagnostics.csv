@@ -1,0 +1,12 @@
+quantity,value
+q quadrature,0.4435076664867026
+q exact,0.44350766648670215
+absolute difference,4.440892098500626e-16
+affine direct c,2.650994749224246e-18
+affine direct b,-9.49480015751423e-18
+affine weighted c,-1.2690756209382713e-17
+affine weighted b,3.819248313996164e-18
+quadratic direct c,4.4921474187151885e-18
+quadratic direct d,-2.199262731312606e-18
+quadratic weighted c,-3.208099237417485e-18
+quadratic weighted d,1.5496914447548203e-18

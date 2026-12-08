@@ -1,0 +1,9 @@
+check,value
+time-affine family requires c,0.0
+forcing F,0.39003
+exact compensated jump I[u],0.30002999999999996
+exact diffusion contribution,0.09
+exact PDE residual,0.0
+max |finite-difference Laplacian error|,2.5477618237346178e-08
+max |Monte-Carlo PDE residual|,7.075453911320473e-06
+largest MC residual / its jump SE,2.357590576648465

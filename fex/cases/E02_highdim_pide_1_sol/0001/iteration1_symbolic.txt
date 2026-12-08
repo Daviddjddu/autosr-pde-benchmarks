@@ -1,0 +1,8 @@
+Iteration 1: terminal-compatible radial ansatz u=q+c(1-t)
+diffusion(q) = theta**2
+jump(q) = lambda*(m**2 + s**2)
+F = lambda*(m**2 + s**2) + theta**2
+residual = -c
+residual equation solution = [0]
+numeric F = 0.390030000000
+conclusion: c=0, hence u=q is already an exact solution.

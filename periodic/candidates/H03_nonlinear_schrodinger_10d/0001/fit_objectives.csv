@@ -1,0 +1,4 @@
+formulation,beta,objective
+absolute PDE residual,0.09999999984347598,1.435826876490167e-09
+divided PDE / local eigenvalue variance,0.09999999929824394,5.081321106116682e-09
+constrained energy,0.10000000329065552,-1.8043043595162522

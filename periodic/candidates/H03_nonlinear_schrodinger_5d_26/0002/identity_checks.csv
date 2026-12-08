@@ -1,0 +1,2 @@
+given_c,bessel_normalizing_c,c_absolute_difference,exact_amplitude,normalization_mean_psi_squared,given_c_mean_psi_squared,heldout_max_abs_direct_pde_residual,heldout_rms_direct_pde_residual
+1.104085531496,1.104085531496162,1.6187051699034782e-13,0.9057269309968096,1.0000000000000004,1.0000000000002935,5.658036133903781e-15,4.367432448920462e-16

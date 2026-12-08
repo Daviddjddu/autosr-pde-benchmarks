@@ -1,0 +1,4 @@
+iteration,psi,lambda,analytic_residual_rms,qmc_mean_psi_squared
+1: constant,1,0.0,1.0950941500531512,1.0
+2: stationary,exp(-V),0.0,0.0,2.202969458350747
+3: normalized stationary,0.6737463017971443 exp(-V),0.0,0.0,1.0000029125498489

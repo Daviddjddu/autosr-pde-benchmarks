@@ -1,0 +1,13 @@
+{
+  "ansatz": "sum_{i=1}^{60} x_i^3",
+  "one_coordinate_operator": "t*(t**2 - 6)",
+  "one_coordinate_symbolic_residual": "0",
+  "rational_60d_checks": 8,
+  "rational_pde_residuals_all_exactly_zero": true,
+  "boundary_points_checked": 10062,
+  "boundary_max_abs": 0.0,
+  "value_range_on_closed_cube": [
+    0.0,
+    60.0
+  ]
+}
