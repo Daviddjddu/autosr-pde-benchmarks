@@ -336,7 +336,7 @@ def run(case_id,path,out,large_n=100000,seeds=(20261022,20261023,20261024),plots
     with (out/'metrics.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=keys);w.writeheader();w.writerows(rows)
     if plots:figures(out,case,*plot_values,PAPER.get(case_id))
-    (out/'说明.txt').write_text('最终候选独立评价。metrics.json 包含全部参数、来源、采样指纹和限制。\n误差表图片使用第一组大样本；CSV另列作者验证点数和三组大样本。\n论文报告值为训练末期聚合，AutoSR值为最终候选，不能称同一统计过程。\n未强行调整候选振幅；符号对齐前后误差均保留。归一化/周期/模态检查需结合查看，不能仅看 density 图。\n')
+    (out/'NOTES.txt').write_text('Independent evaluation of the final candidate. metrics.json records all parameters, sources, sampling fingerprints, and limitations.\nThe error-table figure uses the first large sample; the CSV also lists the author validation point count and the three large samples.\nPublished values are averages over the end of training, whereas the AutoSR values come from the final candidate; the two are not the same statistical procedure.\nCandidate amplitudes were not rescaled; errors before and after sign alignment are both kept. Check normalization, periodicity, and mode together; the density plot alone is not sufficient.\n')
     return report
 
 
